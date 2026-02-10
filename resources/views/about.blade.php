@@ -1,7 +1,7 @@
 <x-app-layout>
     <div class="max-w-4xl mx-auto px-4">
         <h1 class="text-3xl font-bold mb-4">About Page</h1>
-        <h2>Hola desde ek controldor de PostController</h2>
+        <h2>Hola desde el controlador de PostController</h2>
         <h3>El valor ingresado del parámetro es:{{$parametro}}</h3>
         <x-alert2 type="Warning" class="mb-4">
             <!-- slot es una variable que representa el contenido dentro del componente -->
@@ -16,6 +16,6 @@
     </div>
     <!-- El siguiente fragmento es el uso de directivas basadas en blade -->
     @if(!empty($nombre))
-    <h4>El nombre ingresadi es:{{$nombre}}</h4>
+    <h4>El nombre ingresado es:{{$nombre}}</h4>
     @endif
 </x-app-layout>
